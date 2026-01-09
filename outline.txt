@@ -1,0 +1,13 @@
+Button Click
+   ↓
+ingestion/*.py
+   ↓
+data/raw → data/processed
+   ↓
+scoring/*.py
+   ↓
+composite.py
+   ↓
+snapshot saved
+   ↓
+UI updated
